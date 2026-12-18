@@ -89,3 +89,18 @@ article{padding:28px 14px}
 .walking #music:not(:hover) span,.walking #clock{display:none}
 .walking #music:not(:hover) b{margin-left:0}
 @media(max-width:860px){.walking #view output{bottom:11%}}
+.gallery section{justify-content:center;flex-wrap:wrap;margin:12px auto 18px;gap:8px}
+.gallery button,#cinemaBar button,#cinemaBar select{background:#fff1d719;border:1px solid #e7c89c55;padding:9px 14px;border-radius:24px}
+.gallery button[aria-pressed=true],.gallery button:hover,#cinemaBar button:hover{background:#f0d4a3;color:#371e10}
+.gallery .print,.gallery .poster,.gallery img{height:min(43dvh,83vw);object-fit:contain;margin:12px auto}
+.print{background:url(prints.png) 0 center/300% 100%;aspect-ratio:2/3;box-shadow:0 0 0 6px #946338}
+#cinemaBar,#movieStatus,.seated #view div,.seated #view aside,.seated #view output,.seated footer,.seated header h1,.seated #settings{display:none}
+.seated header{justify-content:flex-end}
+.seated #cinemaBar,.seated #movieStatus:not(:empty){display:flex;position:absolute;left:50%;bottom:3%;transform:translateX(-50%);z-index:3;justify-content:center;align-items:center;gap:6px;background:#1e140dea;border:1px solid #f9d8b44d;border-radius:24px;padding:8px;width:max-content;max-width:96vw;flex-wrap:wrap;font-size:13px}
+.seated #movieStatus:not(:empty){bottom:21%}
+#cinemaBar select{max-width:180px}
+#cinemaBar option{background:#24160d}
+@media(max-height:520px){
+ .seated #cinemaBar{bottom:1%;padding:4px}
+ #cinemaBar button,#cinemaBar select{padding:5px 9px}
+}
